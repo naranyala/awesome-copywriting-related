@@ -321,6 +321,7 @@ Study one voice per niche. Hand-copy their work by hand (yes, by hand).
 | [Writesonic](https://writesonic.com/) | SEO long-form + AI search visibility tracking | From ~$49/mo. |
 | [Anyword](https://anyword.com/) | Performance prediction score (claims 82% vs 52% GPT) for ads/landing/email | From ~$39/mo. Real edge for paid media. |
 | [Rytr](https://rytr.me/) | Budget short-form, 40+ templates, 30+ tones | Free / $7.50/mo unlimited-ish. |
+| [Sofia](https://www.sofia-post.com/en) | Photo-based social captions for shop owners who write in WhatsApp | [Free up to 4 posts per network/month](https://www.sofia-post.com/en/pricing). |
 | [Hypotenuse AI](https://www.hypotenuse.ai/) | E-commerce bulk PDPs (Shopify/Amazon) | Scales to 100s SKUs. |
 | [Phrasee](https://phrasee.co/) | Enterprise email subject/push + auto A/B + ESP integrations (SFMC/Braze/Klaviyo) | Enterprise. Used by eBay/Sephora. |
 | [Sudowrite](https://www.sudowrite.com/) | Fiction/storytelling, VSL story sections | ~$19/mo. |
